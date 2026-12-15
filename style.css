@@ -11,8 +11,11 @@ header{border-bottom:1px solid var(--line);font-size:.85rem}
 .mark{display:flex;align-items:center;text-decoration:none;font:italic bold 30px var(--serif);letter-spacing:-2px}
 .mark:after{content:'';width:8px;height:8px;border-radius:100%;margin:12px 0 0 5px;background:var(--orange)}
 nav a,.langs a{text-decoration:none}
-.langs{font:14px var(--mono);gap:12px}
-.langs b{border-bottom:2px solid var(--orange)}
+.langs{flex:none;gap:0;padding:3px;background:var(--soft);border:1px solid var(--line);border-radius:2em;font:600 13px/1 var(--mono)}
+.langs>*{display:grid;place-items:center;min-width:42px;min-height:32px;border-radius:2em}
+.langs [aria-current]{background:var(--ink);color:var(--light)}
+.langs a:hover{background:var(--light);color:var(--ink)}
+.langs a:focus-visible{outline-offset:1px}
 .hero{display:grid;grid-template-columns:1.75fr 1fr;gap:clamp(30px,6vw,100px);padding:clamp(42px,6vw,76px) 0;align-items:center}
 h1,h2,h3,p,figure{margin:0}
 h1,h2,h3{font-family:var(--serif);font-weight:400;text-wrap:balance}
@@ -56,5 +59,6 @@ footer{border-top:1px solid var(--line);font-size:.82rem;color:var(--muted);padd
 footer a{font-weight:600}
 @media(max-width:810px){html{font-size:17px}.hero{grid-template-columns:1.7fr 1fr;gap:26px}h1{font-size:7.8vw}.section{grid-template-columns:1fr;gap:25px}.section .kicker{margin-bottom:6px}figcaption{font-size:.59rem}}
 @media(max-width:650px){nav{gap:16px}nav a:last-child{display:none}header{gap:9px;font-size:.78rem}.hero{display:block;position:relative;padding:37px 0}h1{font-size:clamp(1.88rem,8.85vw,3.28rem);margin:37px 0 30px;line-height:1.06}figure{position:absolute;right:0;top:75px;width:25%}img{border-radius:50%;aspect-ratio:1}figcaption{display:none}.hero .links{gap:13px}.hero .kicker{font-size:.64rem}.choices{flex-direction:column;align-items:flex-start}.result{flex-basis:auto}footer{align-items:flex-start;flex-wrap:wrap;gap:14px}}
-@media(max-width:370px){nav a:nth-child(2){display:none}body{padding:0 16px}h1{font-size:8.9vw}.hero .kicker{letter-spacing:.025em}.hero .links{font-size:.8rem}}
+@media(max-width:405px){nav a:nth-child(2){display:none}}
+@media(max-width:370px){body{padding:0 16px}h1{font-size:8.9vw}.hero .kicker{letter-spacing:.025em}.hero .links{font-size:.8rem}}
 @media print{html{font-size:11pt}body{padding:0}header,.example,footer{display:none}figure{width:74%}.hero,.section{padding:1.25em 0;gap:1em}.section{break-inside:avoid}h1{font-size:40pt}.primary{color:var(--ink);padding:0}}
